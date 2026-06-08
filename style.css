@@ -1,0 +1,872 @@
+/* ================= GLOBAL ================= */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', sans-serif;
+}
+
+body{
+background:#f4f7fb;
+}
+
+/* ================= NAVBAR ================= */
+.navbar{
+height:80px;
+background:#0057d8;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 40px;
+color:white;
+}
+
+.logo-section{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo{
+width:55px;
+height:55px;
+border-radius:50%;
+object-fit:cover;
+border:2px solid white;
+}
+
+/* ================= NAV LINKS ================= */
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:600;
+}
+
+/* ================= HERO ================= */
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px 60px;
+background:#eaf3ff;
+gap:40px;
+}
+
+.hero-text{
+width:45%;
+}
+
+.hero-text h1{
+font-size:52px;
+color:#0057d8;
+}
+
+.hero-image{
+width:50%;
+}
+
+.hero-image img{
+width:100%;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ================= FEATURES ================= */
+.features{
+padding:60px;
+text-align:center;
+}
+
+.feature-container{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.feature-card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ================= FOOTER ================= */
+footer{
+text-align:center;
+padding:20px;
+background:#0057d8;
+color:white;
+}
+
+/* ================= AUTH CONTAINER (LOGIN + REGISTER FIX) ================= */
+.auth-container{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#0f4c81,#1e88e5);
+padding:20px;
+}
+
+/* ================= AUTH CARD ================= */
+.auth-card{
+width:420px;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(20px);
+border-radius:18px;
+padding:35px;
+text-align:center;
+color:white;
+box-shadow:0 20px 40px rgba(0,0,0,0.3);
+animation:fadeIn 0.5s ease;
+}
+
+/* ================= 🔥 LOGO FIX (IMPORTANT) ================= */
+.auth-header{
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+margin-bottom:15px;
+}
+
+.auth-logo{
+width:95px;
+height:95px;
+object-fit:cover;
+border-radius:50%;
+
+/* PERFECT CENTERING FIX */
+display:block;
+margin:0 auto 10px auto;
+
+border:3px solid rgba(255,255,255,0.5);
+background:white;
+padding:5px;
+}
+
+/* HEADER TEXT */
+.auth-header h1{
+font-size:22px;
+margin-top:5px;
+}
+
+.auth-header p{
+font-size:13px;
+opacity:0.9;
+margin-top:5px;
+}
+
+/* ================= INPUT GROUP (FIXED EYE ISSUE) ================= */
+.input-group{
+position:relative;
+width:100%;
+margin-bottom:15px;
+}
+
+.input-group input{
+width:100%;
+height:50px;
+padding-left:45px;
+padding-right:45px;
+border:none;
+border-radius:10px;
+outline:none;
+font-size:15px;
+}
+
+/* LEFT ICON */
+.input-group i.fa-phone,
+.input-group i.fa-lock,
+.input-group i.fa-user{
+position:absolute;
+left:15px;
+top:50%;
+transform:translateY(-50%);
+color:#777;
+}
+
+/* RIGHT EYE ICON */
+.toggle-password{
+position:absolute;
+right:15px;
+top:50%;
+transform:translateY(-50%);
+cursor:pointer;
+color:#777;
+}
+
+/* ================= BUTTON ================= */
+.auth-card button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:10px;
+background:#0057d8;
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.auth-card button:hover{
+background:#0044aa;
+}
+
+/* ================= OPTIONS ================= */
+.options{
+display:flex;
+justify-content:space-between;
+font-size:13px;
+margin-bottom:15px;
+}
+
+/* ================= LINKS ================= */
+.auth-card a{
+color:#ffeb3b;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text,
+.hero-image{
+width:100%;
+}
+
+.feature-container{
+grid-template-columns:1fr;
+}
+
+.auth-card{
+width:90%;
+}
+}
+/* ================= UNIVERSAL BUTTON SYSTEM ================= */
+
+.btn{
+display:inline-block;
+padding:12px 20px;
+border-radius:10px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+border:none;
+cursor:pointer;
+text-align:center;
+}
+
+/* PRIMARY BUTTON (Login / Get Started) */
+.btn-primary{
+background:#0057d8;
+color:white;
+box-shadow:0 5px 15px rgba(0,87,216,0.3);
+}
+
+.btn-primary:hover{
+background:#0044aa;
+transform:translateY(-2px);
+}
+
+/* SUCCESS BUTTON (Register / Learn More) */
+.btn-success{
+background:#16a34a;
+color:white;
+box-shadow:0 5px 15px rgba(22,163,74,0.3);
+}
+
+.btn-success:hover{
+background:#0f7a36;
+transform:translateY(-2px);
+}
+
+/* OUTLINE BUTTON (optional clean style) */
+.btn-outline{
+background:transparent;
+border:2px solid white;
+color:white;
+}
+
+.btn-outline:hover{
+background:white;
+color:#0057d8;
+}
+
+/* ================= HERO BUTTONS LAYOUT ================= */
+.hero-buttons{
+display:flex;
+gap:15px;
+margin-top:25px;
+}
+
+/* responsive */
+@media(max-width:768px){
+.hero-buttons{
+flex-direction:column;
+}
+
+.hero-buttons .btn{
+width:100%;
+}
+}
+/* ================= DASHBOARD ================= */
+
+.dashboard-header{
+background:#0057d8;
+color:white;
+padding:15px 30px;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.user-info{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.dashboard{
+padding:40px;
+}
+
+.dashboard h1{
+margin-bottom:30px;
+color:#0057d8;
+}
+
+.dashboard-cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card i{
+font-size:45px;
+color:#0057d8;
+margin-bottom:15px;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.card h2{
+color:#16a34a;
+margin-top:10px;
+}
+
+/* ================= BUTTONS ================= */
+
+.btn{
+display:inline-block;
+padding:12px 20px;
+border-radius:10px;
+text-decoration:none;
+font-weight:bold;
+cursor:pointer;
+border:none;
+}
+
+.btn-primary{
+background:#0057d8;
+color:white;
+}
+
+.btn-primary:hover{
+background:#0044aa;
+}
+
+.btn-success{
+background:#16a34a;
+color:white;
+}
+
+.btn-success:hover{
+background:#0f7a36;
+}
+
+.btn-danger{
+background:#dc3545;
+color:white;
+}
+
+.btn-danger:hover{
+background:#b02a37;
+}
+/* ================= TABLE SECTION ================= */
+
+.table-section{
+padding:40px;
+}
+
+.table-section h2{
+margin-bottom:20px;
+color:#0057d8;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+border-radius:10px;
+overflow:hidden;
+}
+
+thead{
+background:#0057d8;
+color:white;
+}
+
+th,
+td{
+padding:15px;
+text-align:left;
+border-bottom:1px solid #ddd;
+}
+
+tbody tr:hover{
+background:#f5f8ff;
+}
+/* ================= QUEUE PAGE ================= */
+
+.queue-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+        135deg,
+        #0f4c81,
+        #1e88e5
+    );
+    padding:20px;
+}
+
+.queue-card{
+    width:550px;
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+.queue-logo{
+    width:80px;
+    height:80px;
+    object-fit:cover;
+    border-radius:50%;
+    margin-bottom:10px;
+}
+
+.queue-header h1{
+    color:#0057d8;
+    margin-bottom:5px;
+}
+
+.queue-header p{
+    color:#666;
+    margin-bottom:20px;
+}
+
+.queue-icon{
+    font-size:60px;
+    color:#0057d8;
+    margin-bottom:15px;
+}
+
+.queue-card h2{
+    color:#333;
+    margin-bottom:15px;
+}
+
+.queue-number{
+    font-size:90px;
+    font-weight:bold;
+    color:#16a34a;
+    margin:20px 0;
+    letter-spacing:5px;
+}
+
+.queue-message{
+    color:#666;
+    margin-bottom:25px;
+}
+
+.queue-info{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.info-box{
+    background:#f4f7fb;
+    padding:15px;
+    border-radius:10px;
+    min-width:120px;
+}
+
+.info-box h3{
+    font-size:14px;
+    color:#0057d8;
+    margin-bottom:5px;
+}
+
+.info-box span{
+    font-weight:bold;
+}
+
+.queue-actions{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+
+/* Buttons */
+.btn{
+    display:inline-block;
+    padding:12px 20px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:#0057d8;
+    color:white;
+}
+
+.btn-primary:hover{
+    background:#0044aa;
+}
+
+.btn-success{
+    background:#16a34a;
+    color:white;
+}
+
+.btn-success:hover{
+    background:#0f7a36;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .queue-card{
+        width:95%;
+        padding:25px;
+    }
+
+    .queue-number{
+        font-size:60px;
+    }
+
+    .queue-info{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .queue-actions{
+        flex-direction:column;
+    }
+}
+/* ================= QUEUE STATUS PAGE ================= */
+
+.status-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+        135deg,
+        #0f4c81,
+        #1e88e5
+    );
+    padding:20px;
+}
+
+.status-card{
+    width:700px;
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+.status-logo{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:10px;
+}
+
+.status-card h1{
+    color:#0057d8;
+}
+
+.status-card p{
+    color:#666;
+    margin-bottom:25px;
+}
+
+.status-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.status-box{
+    background:#f4f7fb;
+    padding:20px;
+    border-radius:12px;
+}
+
+.status-box i{
+    font-size:35px;
+    color:#0057d8;
+    margin-bottom:10px;
+}
+
+.status-box h3{
+    margin-bottom:10px;
+}
+
+.status-box span{
+    font-size:24px;
+    font-weight:bold;
+    color:#16a34a;
+}
+
+.queue-progress{
+    margin-bottom:25px;
+}
+
+.progress-bar{
+    width:100%;
+    height:20px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress-fill{
+    width:70%;
+    height:100%;
+    background:#16a34a;
+}
+
+.status-buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+
+@media(max-width:768px){
+
+    .status-card{
+        width:95%;
+        padding:25px;
+    }
+
+    .status-grid{
+        grid-template-columns:1fr;
+    }
+
+    .status-buttons{
+        flex-direction:column;
+    }
+}
+/* ================= DOCTOR DASHBOARD ================= */
+
+.doctor-dashboard{
+padding:40px;
+}
+
+.doctor-dashboard h1{
+margin-bottom:25px;
+color:#0057d8;
+}
+
+.doctor-stats{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.stat-card{
+background:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+box-shadow:
+0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.stat-card:hover{
+transform:translateY(-5px);
+}
+
+.stat-card i{
+font-size:45px;
+color:#0057d8;
+margin-bottom:15px;
+}
+
+.stat-card h2{
+color:#16a34a;
+margin-top:10px;
+}
+
+/* ================= PATIENT LIST ================= */
+
+.patient-list{
+padding:40px;
+}
+
+.patient-list h2{
+margin-bottom:20px;
+color:#0057d8;
+}
+/* ================= RECEPTION DASHBOARD ================= */
+
+.reception-dashboard{
+padding:40px;
+}
+
+.register-patient{
+padding:40px;
+}
+
+.register-patient h2{
+margin-bottom:20px;
+color:#0057d8;
+}
+
+.register-patient form{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-row{
+display:flex;
+gap:15px;
+margin-bottom:15px;
+}
+
+.form-row input,
+.form-row select{
+flex:1;
+padding:12px;
+border:1px solid #ddd;
+border-radius:10px;
+font-size:15px;
+}
+
+.form-row input:focus,
+.form-row select:focus{
+outline:none;
+border-color:#0057d8;
+}
+
+@media(max-width:768px){
+
+.form-row{
+flex-direction:column;
+}
+
+}
+/* ================= MANAGE USERS ================= */
+
+.manage-users{
+padding:40px;
+}
+
+.manage-users h1{
+margin-bottom:20px;
+color:#0057d8;
+}
+
+.action-bar{
+margin-bottom:20px;
+display:flex;
+justify-content:flex-end;
+}
+
+.action-bar .btn{
+display:flex;
+align-items:center;
+gap:8px;
+}
+
+.manage-users table{
+width:100%;
+border-collapse:collapse;
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.manage-users th{
+background:#0057d8;
+color:white;
+padding:15px;
+text-align:left;
+}
+
+.manage-users td{
+padding:15px;
+border-bottom:1px solid #eee;
+}
+
+.manage-users tr:hover{
+background:#f7faff;
+}
+
+.manage-users td .btn{
+margin-right:5px;
+}
